@@ -1,0 +1,368 @@
+.srv-hero-section *,
+.srv-hero-section *::before,
+.srv-hero-section *::after {
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+ 
+/* ── HERO WRAPPER ── */
+.srv-hero-section {
+  position: relative !important;
+  width: 100% !important;
+  height: 40vh !important;
+  min-height: unset !important;
+  max-height: unset !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+ 
+/* ── BACKGROUND IMAGE ── */
+.srv-hero-section .srv-hero-bg {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important; left: 0 !important;
+  right: 0 !important; bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
+  border: none !important;
+  border-radius: 0 !important;
+  max-width: none !important;
+}
+ 
+/* ── DARK OVERLAY ── */
+.srv-hero-section .srv-hero-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important; left: 0 !important;
+  right: 0 !important; bottom: 0 !important;
+  background: rgba(0, 0, 0, 0.50) !important;
+  z-index: 1 !important;
+}
+ 
+/* ── CONTENT CENTER ── */
+.srv-hero-section .srv-hero-content {
+  position: relative !important;
+  z-index: 2 !important;
+  text-align: center !important;
+  padding: 0 20px !important;
+}
+ 
+/* ── TITLE ── */
+.srv-hero-section .srv-hero-title {
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: clamp(2rem, 5vw, 3rem) !important;
+  font-weight: 800 !important;
+  color: #ffffff !important;
+  line-height: 1.15 !important;
+  letter-spacing: 1px !important;
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: none !important;
+  text-transform: none !important;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3) !important;
+}
+ 
+/* ── BREADCRUMB ── */
+.srv-hero-section .srv-hero-breadcrumb {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: clamp(0.82rem, 2vw, 1rem) !important;
+  font-weight: 500 !important;
+  color: #ffffff !important;
+  list-style: none !important;
+  flex-wrap: wrap !important;
+}
+.srv-hero-section .srv-hero-breadcrumb a {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+  transition: color 0.2s !important;
+}
+.srv-hero-section .srv-hero-breadcrumb a:hover {
+  color: #c5e8b0 !important;
+  text-decoration: none !important;
+}
+.srv-hero-section .srv-hero-breadcrumb .srv-sep {
+  color: rgba(255,255,255,0.75) !important;
+  font-weight: 400 !important;
+}
+.srv-hero-section .srv-hero-breadcrumb .srv-current {
+  color: rgba(255,255,255,0.80) !important;
+  font-weight: 400 !important;
+}
+ 
+/* ── RESPONSIVE ── */
+@media (max-width: 767px) {
+  .srv-hero-section {
+    height: 40vh !important;
+    min-height: unset !important;
+  }
+  .srv-hero-section .srv-hero-title {
+    font-size: clamp(1.6rem, 7vw, 2.2rem) !important;
+    margin-bottom: 8px !important;
+  }
+}
+@media (max-width: 480px) {
+  .srv-hero-section {
+    height: 40vh !important;
+    min-height: unset !important;
+  }
+}
+
+/* service section css */
+.gsrv-section *,
+.gsrv-section *::before,
+.gsrv-section *::after {
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+ 
+/* ── SECTION ── */
+.gsrv-section {
+  padding: 72px 32px 88px !important;
+  background: linear-gradient(150deg, #f0f9f0 0%, #e8f5e8 100%) !important;
+  font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif !important;
+  color: #1a2e1d !important;
+}
+ 
+/* ── HEADING ── */
+.gsrv-section .gsrv-header {
+  text-align: center !important;
+  margin-bottom: 52px !important;
+}
+.gsrv-section .gsrv-title {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: clamp(2rem, 4.5vw, 3rem) !important;
+  font-weight: 700 !important;
+  color: #1a2e1d !important;
+  line-height: 1.2 !important;
+  border: none !important;
+  background: none !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+.gsrv-section .gsrv-title .gsrv-gold { color: #c5a24a !important; }
+.gsrv-section .gsrv-subtitle {
+  color: #5a7060 !important;
+  font-size: 1rem !important;
+  margin-top: 10px !important;
+  line-height: 1.5 !important;
+}
+.gsrv-section .gsrv-divider {
+  display: block !important;
+  width: 70px !important;
+  height: 4px !important;
+  background: linear-gradient(90deg, #4caf72, #c5a24a) !important;
+  border-radius: 4px !important;
+  margin: 14px auto 0 !important;
+}
+ 
+/* ── GRID ──
+   Laptop ≥1024px  → 4 columns
+   Tablet 768–1023 → 2 columns
+   Mobile <768px   → 1 column
+*/
+.gsrv-section .gsrv-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 24px !important;
+  max-width: 1400px !important;
+  margin: 0 auto !important;
+  list-style: none !important;
+}
+ 
+/* ── CARD ── */
+.gsrv-section .gsrv-card {
+  background: #fff !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 20px rgba(30,77,43,0.10) !important;
+  transition: transform 0.32s ease, box-shadow 0.32s ease !important;
+  display: flex !important;
+  flex-direction: column !important;
+  animation: gsrvFadeUp 0.55s ease both !important;
+}
+.gsrv-section .gsrv-card:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 16px 42px rgba(30,77,43,0.18) !important;
+}
+.gsrv-section .gsrv-card:nth-child(1){animation-delay:0.04s!important}
+.gsrv-section .gsrv-card:nth-child(2){animation-delay:0.08s!important}
+.gsrv-section .gsrv-card:nth-child(3){animation-delay:0.12s!important}
+.gsrv-section .gsrv-card:nth-child(4){animation-delay:0.16s!important}
+.gsrv-section .gsrv-card:nth-child(5){animation-delay:0.20s!important}
+.gsrv-section .gsrv-card:nth-child(6){animation-delay:0.24s!important}
+.gsrv-section .gsrv-card:nth-child(7){animation-delay:0.28s!important}
+.gsrv-section .gsrv-card:nth-child(8){animation-delay:0.32s!important}
+ 
+@keyframes gsrvFadeUp {
+  from { opacity:0; transform:translateY(24px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+ 
+/* ── IMAGE WRAP ── */
+.gsrv-section .gsrv-img-wrap {
+  position: relative !important;
+  width: 100% !important;
+  height: 210px !important;
+  overflow: hidden !important;
+  flex-shrink: 0 !important;
+}
+.gsrv-section .gsrv-img-wrap img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 0 !important;
+  border: none !important;
+  max-width: none !important;
+  transition: opacity 0.45s ease !important;
+}
+/* img1 = visible by default; img2 = hidden */
+.gsrv-section .gsrv-img-wrap .gsrv-img1 { opacity: 1 !important; z-index: 1 !important; }
+.gsrv-section .gsrv-img-wrap .gsrv-img2 { opacity: 0 !important; z-index: 2 !important; }
+/* On card hover → swap images */
+.gsrv-section .gsrv-card:hover .gsrv-img1 { opacity: 0 !important; }
+.gsrv-section .gsrv-card:hover .gsrv-img2 { opacity: 1 !important; }
+ 
+/* ── BADGE on image ── */
+.gsrv-section .gsrv-badge {
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  padding: 5px 14px !important;
+  border-radius: 30px !important;
+  font-size: 0.65rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: #fff !important;
+  z-index: 3 !important;
+  line-height: 1.4 !important;
+  display: inline-block !important;
+}
+.gsrv-section .gsrv-badge-popular  { background: #2d6a2d !important; }
+.gsrv-section .gsrv-badge-premium  { background: linear-gradient(135deg,#c5a24a,#a07d30) !important; }
+.gsrv-section .gsrv-badge-seasonal { background: linear-gradient(135deg,#e07b39,#c5602a) !important; }
+.gsrv-section .gsrv-badge-eco      { background: #00897b !important; }
+.gsrv-section .gsrv-badge-new      { background: #4caf72 !important; }
+.gsrv-section .gsrv-badge-value    { background: linear-gradient(135deg,#c5a24a,#e07b39) !important; }
+ 
+/* ── CARD CONTENT ── */
+.gsrv-section .gsrv-content {
+  padding: 18px 18px 20px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 !important;
+}
+.gsrv-section .gsrv-content h3 {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+  color: #1a2e1d !important;
+  margin-bottom: 8px !important;
+  line-height: 1.3 !important;
+  border: none !important;
+  background: none !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+.gsrv-section .gsrv-desc {
+  font-size: 0.8rem !important;
+  color: #5a7060 !important;
+  line-height: 1.6 !important;
+  margin-bottom: 14px !important;
+  flex: 1 !important;
+}
+ 
+/* ── PRICE ── */
+.gsrv-section .gsrv-price-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  flex-wrap: wrap !important;
+  margin-bottom: 14px !important;
+}
+.gsrv-section .gsrv-price {
+  font-size: 1.3rem !important;
+  font-weight: 700 !important;
+  color: #2d6a2d !important;
+  line-height: 1 !important;
+}
+.gsrv-section .gsrv-price-per {
+  font-size: 0.78rem !important;
+  color: #5a7060 !important;
+}
+ 
+/* ── BOOK BUTTON ── */
+.gsrv-section .gsrv-btn {
+  display: block !important;
+  width: 100% !important;
+  text-align: center !important;
+  padding: 10px 16px !important;
+  background: linear-gradient(135deg, #3a8a3a, #2d6a2d) !important;
+  color: #fff !important;
+  border: 2px solid #2d6a2d !important;
+  border-radius: 50px !important;
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+  letter-spacing: 0.04em !important;
+  transition: background 0.25s, transform 0.2s, box-shadow 0.25s !important;
+  box-shadow: 0 3px 12px rgba(45,106,45,0.25) !important;
+  font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif !important;
+  line-height: 1.4 !important;
+}
+.gsrv-section .gsrv-btn:hover {
+  background: linear-gradient(135deg, #2d6a2d, #1a4a1a) !important;
+  border-color: #1a4a1a !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 18px rgba(45,106,45,0.35) !important;
+}
+ 
+/* ── TABLET 768–1023px → 2 cols ── */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .gsrv-section .gsrv-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+  }
+  .gsrv-section .gsrv-img-wrap { height: 200px !important; }
+}
+ 
+/* ── MOBILE <768px → 1 col ── */
+@media (max-width: 767px) {
+  .gsrv-section {
+    padding: 48px 16px 60px !important;
+  }
+  .gsrv-section .gsrv-grid {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+    max-width: 480px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .gsrv-section .gsrv-img-wrap { height: 220px !important; }
+  .gsrv-section .gsrv-title {
+    font-size: clamp(1.7rem, 6vw, 2.2rem) !important;
+  }
+}
+ 
+@media (max-width: 400px) {
+  .gsrv-section .gsrv-img-wrap { height: 190px !important; }
+}

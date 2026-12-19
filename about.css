@@ -1,0 +1,606 @@
+.aboutus-hero-section {
+  position: relative;
+  width: 100%;
+  height: 40vh;
+  min-height: 260px;
+  max-height: 450px;
+  background: url('images/bloomingflower.png') center center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.aboutus-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1;
+}
+
+.aboutus-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.aboutus-hero-title-wrap h1 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: clamp(32px, 5vw, 72px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.aboutus-hero-path {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(14px, 1.6vw, 22px);
+  font-weight: 500;
+}
+
+.aboutus-hero-path a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.aboutus-hero-path a:hover {
+  color: #f5c16c;
+}
+
+.aboutus-hero-path span {
+  margin: 0 6px;
+  color: #fff;
+}
+
+/* Large tablets and below */
+@media (max-width: 991px) {
+  .aboutus-hero-section {
+    height: 40vh;
+    min-height: 220px;
+  }
+
+  .aboutus-hero-inner {
+    padding: 0 16px;
+  }
+
+  .aboutus-hero-title-wrap h1 {
+    margin-bottom: 10px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 767px) {
+  .aboutus-hero-section {
+    height: 40vh;
+    min-height: 200px;
+    background-position: center center;
+  }
+
+  .aboutus-hero-inner {
+    padding: 0 14px;
+  }
+
+  .aboutus-hero-title-wrap h1 {
+    font-size: clamp(28px, 8vw, 42px);
+  }
+
+  .aboutus-hero-path {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .aboutus-hero-path span {
+    margin: 0 4px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .aboutus-hero-section {
+    height: 40vh;
+    min-height: 180px;
+  }
+
+  .aboutus-hero-title-wrap h1 {
+    font-size: 30px;
+  }
+
+  .aboutus-hero-path {
+    font-size: 13px;
+  }
+}
+
+
+/* our story section  */
+/* ===========================
+   OUR STORY SECTION
+=========================== */
+.our-story-section {
+    width: 100%;
+    padding: 80px 0 70px;
+    background: #f8f9f5;
+    overflow: hidden;
+}
+
+.our-story-container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.our-story-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+/* ===========================
+   LEFT CONTENT
+=========================== */
+.our-story-content {
+    width: 50%;
+}
+
+.our-story-tag {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #e7f0e3;
+    color: #2e7d32;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 28px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.our-story-content h2 {
+    font-size: 68px;
+    line-height: 1.08;
+    font-weight: 800;
+    color: #1b5e20;
+    margin-bottom: 28px;
+    max-width: 900px;
+}
+
+.our-story-content h2 br {
+    display: block;
+}
+
+.our-story-content p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #4f5f5a;
+    margin-bottom: 22px;
+    max-width: 860px;
+}
+
+/* ===========================
+   RIGHT IMAGE
+=========================== */
+.our-story-image {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.our-story-image img {
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+    border-radius: 30px;
+    display: block;
+    background: #f1f1ed;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* ===========================
+   COUNTER SECTION
+=========================== */
+.garden-counter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.garden-counter-card {
+    background: #ffffff;
+    border: 1px solid #e5ece1;
+    border-radius: 22px;
+    padding: 32px 18px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    transition: all 0.3s ease;
+}
+
+.garden-counter-card:hover {
+    transform: translateY(-5px);
+}
+
+.garden-counter-number {
+    font-size: 44px;
+    line-height: 1;
+    font-weight: 800;
+    color: #1b5e20;
+    margin-bottom: 12px;
+}
+
+.garden-counter-card p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #647064;
+}
+
+/* ===========================
+   MOBILE: 275px to 767px
+   Image upar, content niche
+=========================== */
+@media (min-width: 275px) and (max-width: 767px) {
+    .our-story-section {
+        padding: 45px 0 45px;
+    }
+
+    .our-story-container {
+        padding: 0 18px;
+    }
+
+    .our-story-wrapper {
+        flex-direction: column-reverse;
+        gap: 28px;
+        margin-bottom: 30px;
+    }
+
+    .our-story-content,
+    .our-story-image {
+        width: 100%;
+    }
+
+    .our-story-tag {
+        font-size: 13px;
+        padding: 10px 22px;
+        margin-bottom: 18px;
+    }
+
+    .our-story-content h2 {
+        font-size: 30px;
+        line-height: 1.15;
+        margin-bottom: 18px;
+        max-width: 100%;
+    }
+
+    .our-story-content p {
+        font-size: 15px;
+        line-height: 1.85;
+        margin-bottom: 16px;
+        max-width: 100%;
+    }
+
+    .our-story-image img {
+        height: 260px;
+        border-radius: 20px;
+    }
+
+    .garden-counter-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .garden-counter-card {
+        padding: 24px 16px;
+        border-radius: 18px;
+    }
+
+    .garden-counter-number {
+        font-size: 34px;
+    }
+
+    .garden-counter-card p {
+        font-size: 14px;
+    }
+}
+
+/* ===========================
+   TABLET: 768px to 1023px
+   Left content, right image
+=========================== */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .our-story-section {
+        padding: 60px 0 55px;
+    }
+
+    .our-story-container {
+        padding: 0 28px;
+    }
+
+    .our-story-wrapper {
+        flex-direction: row;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+
+    .our-story-content,
+    .our-story-image {
+        width: 50%;
+    }
+
+    .our-story-tag {
+        font-size: 13px;
+        padding: 10px 22px;
+        margin-bottom: 20px;
+    }
+
+    .our-story-content h2 {
+        font-size: 30px;
+        line-height: 1.12;
+        margin-bottom: 20px;
+        max-width: 100%;
+    }
+
+    .our-story-content p {
+        font-size: 15px;
+        line-height: 1.85;
+        margin-bottom: 16px;
+        max-width: 100%;
+    }
+
+    .our-story-image img {
+        height: 420px;
+        border-radius: 24px;
+    }
+
+    .garden-counter-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .garden-counter-number {
+        font-size: 38px;
+    }
+
+    .garden-counter-card p {
+        font-size: 15px;
+    }
+}
+
+/* ===========================
+   LAPTOP: 1024px to 1440px
+   Left content, right image
+=========================== */
+@media (min-width: 1024px) and (max-width: 1440px) {
+    .our-story-section {
+        padding: 80px 0 70px;
+    }
+
+    .our-story-container {
+        padding: 0 40px;
+    }
+
+    .our-story-wrapper {
+        flex-direction: row;
+        gap: 50px;
+    }
+
+    .our-story-content,
+    .our-story-image {
+        width: 50%;
+    }
+
+    .our-story-content h2 {
+        font-size: 30px;
+        line-height: 1.08;
+    }
+
+    .our-story-content p {
+        font-size: 18px;
+    }
+
+    .our-story-image img {
+        height: 560px;
+    }
+
+    .garden-counter-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+    }
+}
+
+/* ===========================
+   EXTRA LARGE SCREEN SAFE
+=========================== */
+@media (min-width: 1441px) {
+    .our-story-content h2 {
+        font-size: 72px;
+    }
+
+    .our-story-image img {
+        height: 600px;
+    }
+
+    .garden-counter-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+
+
+/* meet our team section */
+.team-section {
+  padding: 80px 20px;
+  background: #f7f9f4;
+}
+
+.team-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.section-title span {
+  color: #4caf50;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  color: #777;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.mb-5 {
+  margin-bottom: 50px;
+}
+
+/* Team Grid */
+.team-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Team Card */
+.team-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  height: 100%;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+}
+
+.team-image {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.team-info {
+  padding: 22px 18px 26px;
+  text-align: center;
+}
+
+.team-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+.team-position {
+  font-size: 15px;
+  font-weight: 500;
+  color: #4caf50;
+  margin-bottom: 12px;
+}
+
+.team-bio {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .team-section {
+    padding: 70px 18px;
+  }
+
+  .team-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .text-muted {
+    font-size: 15px;
+  }
+
+  .team-image {
+    height: 250px;
+  }
+
+  .team-name {
+    font-size: 18px;
+  }
+
+  .team-position {
+    font-size: 14px;
+  }
+
+  .team-bio {
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .team-section {
+    padding: 60px 15px;
+  }
+
+  .team-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .text-muted {
+    font-size: 14px;
+  }
+
+  .team-image {
+    height: 220px;
+  }
+
+  .team-info {
+    padding: 20px 16px 22px;
+  }
+
+  .team-name {
+    font-size: 17px;
+  }
+
+  .team-position {
+    font-size: 13px;
+  }
+
+  .team-bio {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}

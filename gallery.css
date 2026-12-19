@@ -1,0 +1,435 @@
+.glry-hero *,
+.glry-hero *::before,
+.glry-hero *::after {
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+ 
+/* ── HERO WRAPPER ── */
+.glry-hero {
+  position: relative !important;
+  width: 100% !important;
+  height: 40vh !important;
+  min-height: unset !important;
+  max-height: unset !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+ 
+/* ── BACKGROUND IMAGE ── */
+.glry-hero .glry-bg {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
+  border: none !important;
+  border-radius: 0 !important;
+  max-width: none !important;
+  z-index: 0 !important;
+}
+ 
+/* ── DARK OVERLAY ── */
+.glry-hero .glry-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: rgba(0, 0, 0, 0.55) !important;
+  z-index: 1 !important;
+}
+ 
+/* ── CONTENT ── */
+.glry-hero .glry-content {
+  position: relative !important;
+  z-index: 2 !important;
+  text-align: center !important;
+  padding: 0 20px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+}
+ 
+/* ── TITLE ── */
+.glry-hero .glry-title {
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: clamp(2rem, 5vw, 3.2rem) !important;
+  font-weight: 800 !important;
+  color: #ffffff !important;
+  line-height: 1.15 !important;
+  letter-spacing: 1px !important;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.4) !important;
+  border: none !important;
+  background: none !important;
+  text-transform: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+ 
+/* ── BREADCRUMB ── */
+.glry-hero .glry-breadcrumb {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: clamp(0.82rem, 2vw, 1rem) !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.glry-hero .glry-breadcrumb a {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+  transition: color 0.2s !important;
+}
+.glry-hero .glry-breadcrumb a:hover {
+  color: #c5e8b0 !important;
+  text-decoration: none !important;
+}
+.glry-hero .glry-sep {
+  color: rgba(255,255,255,0.7) !important;
+  font-weight: 400 !important;
+}
+.glry-hero .glry-current {
+  color: rgba(255,255,255,0.85) !important;
+  font-weight: 500 !important;
+}
+ 
+/* ── ALL SCREENS: strictly 40vh, no min/max override ── */
+@media (max-width: 1199px) { .glry-hero { height: 40vh !important; } }
+@media (max-width: 1023px) { .glry-hero { height: 40vh !important; } }
+@media (max-width: 767px)  { .glry-hero { height: 40vh !important; } .glry-hero .glry-title { font-size: clamp(1.6rem, 7vw, 2.2rem) !important; } }
+@media (max-width: 480px)  { .glry-hero { height: 40vh !important; } }
+@media (max-width: 360px)  { .glry-hero { height: 40vh !important; } }
+
+/* gallery section */
+.ggl-section *,
+.ggl-section *::before,
+.ggl-section *::after {
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+ 
+/* ── SECTION ── */
+.ggl-section {
+  padding: 70px 32px 88px !important;
+  background: #f5f9f5 !important;
+  font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif !important;
+  color: #1a2e1d !important;
+}
+ 
+/* ── FILTER BUTTONS ── */
+.ggl-section .ggl-filters {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  justify-content: center !important;
+  margin-bottom: 40px !important;
+  list-style: none !important;
+}
+.ggl-section .ggl-filter-btn {
+  padding: 9px 22px !important;
+  border-radius: 50px !important;
+  border: 2px solid #2d6a2d !important;
+  background: transparent !important;
+  color: #2d6a2d !important;
+  font-size: 0.88rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.25s ease !important;
+  font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif !important;
+  letter-spacing: 0.02em !important;
+  line-height: 1.4 !important;
+  white-space: nowrap !important;
+}
+.ggl-section .ggl-filter-btn:hover {
+  background: #2d6a2d !important;
+  color: #fff !important;
+}
+.ggl-section .ggl-filter-btn.ggl-active {
+  background: #2d6a2d !important;
+  color: #fff !important;
+  box-shadow: 0 4px 14px rgba(45,106,45,0.30) !important;
+}
+ 
+/* ── HEADING ── */
+.ggl-section .ggl-header {
+  text-align: center !important;
+  margin-bottom: 40px !important;
+}
+.ggl-section .ggl-title {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: clamp(1.9rem, 4vw, 2.8rem) !important;
+  font-weight: 700 !important;
+  color: #1a2e1d !important;
+  line-height: 1.2 !important;
+  border: none !important;
+  background: none !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+.ggl-section .ggl-sub {
+  color: #5a7060 !important;
+  font-size: 0.95rem !important;
+  margin-top: 8px !important;
+  line-height: 1.5 !important;
+}
+ 
+/* ── GRID ── */
+.ggl-section .ggl-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important; /* 1024–1440px default */
+  gap: 20px !important;
+  max-width: 1440px !important;
+  margin: 0 auto !important;
+  list-style: none !important;
+}
+ 
+/* ≥1441px → 4 columns */
+@media (min-width: 1441px) {
+  .ggl-section .ggl-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+/* 768–1023px → 2 columns */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .ggl-section .ggl-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 16px !important;
+  }
+}
+/* <768px → 1 column */
+@media (max-width: 767px) {
+  .ggl-section {
+    padding: 48px 16px 64px !important;
+  }
+  .ggl-section .ggl-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+    max-width: 480px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .ggl-section .ggl-filter-btn {
+    font-size: 0.8rem !important;
+    padding: 7px 16px !important;
+  }
+  .ggl-section .ggl-title {
+    font-size: clamp(1.6rem, 6vw, 2rem) !important;
+  }
+}
+ 
+/* ── IMAGE CARD ── */
+.ggl-section .ggl-card {
+  position: relative !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 18px rgba(30,77,43,0.12) !important;
+  transition: transform 0.32s ease, box-shadow 0.32s ease !important;
+  background: #ddd !important;
+  aspect-ratio: 4/3 !important;
+  display: block !important;
+}
+.ggl-section .ggl-card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 14px 40px rgba(30,77,43,0.22) !important;
+}
+.ggl-section .ggl-card img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 0 !important;
+  border: none !important;
+  max-width: none !important;
+  transition: transform 0.5s ease !important;
+}
+.ggl-section .ggl-card:hover img {
+  transform: scale(1.07) !important;
+}
+ 
+/* dark gradient overlay on card */
+.ggl-section .ggl-card-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(to top, rgba(0,0,0,0.70) 0%, rgba(0,0,0,0.0) 55%) !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+}
+ 
+/* card bottom text */
+.ggl-section .ggl-card-info {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 2 !important;
+  padding: 14px 16px !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  pointer-events: none !important;
+}
+.ggl-section .ggl-card-name {
+  font-size: 0.95rem !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  line-height: 1.2 !important;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.5) !important;
+}
+.ggl-section .ggl-card-cat {
+  font-size: 0.7rem !important;
+  font-weight: 600 !important;
+  color: rgba(255,255,255,0.85) !important;
+  background: rgba(255,255,255,0.18) !important;
+  border: 1px solid rgba(255,255,255,0.3) !important;
+  border-radius: 20px !important;
+  padding: 3px 10px !important;
+  white-space: nowrap !important;
+  backdrop-filter: blur(4px) !important;
+  flex-shrink: 0 !important;
+}
+ 
+/* hidden cards */
+.ggl-section .ggl-card.ggl-hidden {
+  display: none !important;
+}
+ 
+/* ── LOAD MORE BUTTON ── */
+.ggl-section .ggl-load-wrap {
+  text-align: center !important;
+  margin-top: 40px !important;
+}
+.ggl-section .ggl-load-btn {
+  display: inline-block !important;
+  padding: 12px 40px !important;
+  border: 2px solid #2d6a2d !important;
+  border-radius: 50px !important;
+  background: transparent !important;
+  color: #2d6a2d !important;
+  font-size: 0.9rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.25s ease !important;
+  font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif !important;
+  letter-spacing: 0.02em !important;
+}
+.ggl-section .ggl-load-btn:hover {
+  background: #2d6a2d !important;
+  color: #fff !important;
+  box-shadow: 0 4px 16px rgba(45,106,45,0.30) !important;
+}
+ 
+/* ══════════════════════════════════════════
+   LIGHTBOX
+══════════════════════════════════════════ */
+.ggl-lightbox {
+  display: none !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 99999 !important;
+  background: rgba(0,0,0,0.92) !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 20px !important;
+}
+.ggl-lightbox.ggl-lb-open {
+  display: flex !important;
+}
+.ggl-lightbox .ggl-lb-inner {
+  position: relative !important;
+  max-width: 900px !important;
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 14px !important;
+}
+.ggl-lightbox .ggl-lb-img {
+  width: 100% !important;
+  max-height: 75vh !important;
+  object-fit: contain !important;
+  border-radius: 12px !important;
+  display: block !important;
+  border: none !important;
+  max-width: none !important;
+}
+.ggl-lightbox .ggl-lb-caption {
+  color: #fff !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+  font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif !important;
+}
+.ggl-lightbox .ggl-lb-close {
+  position: absolute !important;
+  top: -44px !important;
+  right: 0 !important;
+  width: 36px !important;
+  height: 36px !important;
+  background: rgba(255,255,255,0.15) !important;
+  border: none !important;
+  border-radius: 50% !important;
+  color: #fff !important;
+  font-size: 1.3rem !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: background 0.2s !important;
+}
+.ggl-lightbox .ggl-lb-close:hover {
+  background: rgba(255,255,255,0.30) !important;
+}
+.ggl-lightbox .ggl-lb-prev,
+.ggl-lightbox .ggl-lb-next {
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 44px !important;
+  height: 44px !important;
+  background: rgba(255,255,255,0.15) !important;
+  border: none !important;
+  border-radius: 50% !important;
+  color: #fff !important;
+  font-size: 1.2rem !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: background 0.2s !important;
+  z-index: 2 !important;
+}
+.ggl-lightbox .ggl-lb-prev { left: -60px !important; }
+.ggl-lightbox .ggl-lb-next { right: -60px !important; }
+.ggl-lightbox .ggl-lb-prev:hover,
+.ggl-lightbox .ggl-lb-next:hover {
+  background: rgba(45,106,45,0.70) !important;
+}
+@media (max-width: 767px) {
+  .ggl-lightbox .ggl-lb-prev { left: 0 !important; top: auto !important; bottom: -56px !important; transform: none !important; }
+  .ggl-lightbox .ggl-lb-next { right: 0 !important; top: auto !important; bottom: -56px !important; transform: none !important; }
+}
